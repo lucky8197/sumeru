@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Sumeru",
+  "version": "0.2.2",
+  "identifier": "com.sumeru.panel",
+  "build": {
+    "beforeDevCommand": "vite.cmd",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "tsc.cmd --noEmit && vite.cmd build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{
+      "title": "须弥 Sumeru",
+      "width": 680,
+      "height": 520,
+      "resizable": true,
+      "minWidth": 520,
+      "minHeight": 440,
+      "decorations": false,
+      "transparent": true,
+      "alwaysOnTop": true,
+      "center": true,
+      "visible": false,
+      "skipTaskbar": true,
+      "shadow": false
+    }],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": true, "targets": "nsis", "icon": ["icons/icon.ico"] }
+}
